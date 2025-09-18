@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Monitoring Your Online Identity</name>
+      <description lang="en-US">&lt;strong&gt;Monitoring Your Online Identity&lt;br&gt;&lt;/strong&gt;Every activity we undertake in the digital realm, whether writing an email, participating in a social media platform, uploading a video or shopping online leaves a digital trace that provides clues to our lifestyle and opinions.In this lesson we will explore how to manage your digital footprint and monitor your social media use to project a positive online identity.&lt;strong&gt;At the end of this 20-minute lesson you will:&lt;/strong&gt;&lt;ol&gt;&lt;li&gt;Understand the meaning of &amp;lsquo;online identity&amp;rsquo; and &amp;lsquo;digital footprint&amp;rsquo; and the ways such information can be used by others.&lt;/li&gt;&lt;li&gt;Be aware of issues regarding online safety.&lt;/li&gt;&lt;li&gt;Understand the personal and professional implications of participating in online platforms.&lt;/li&gt;&lt;/ol&gt;&lt;br&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/EHGCdJwRy56eqcWjbT2aKxbD6tGLuDlM" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Lesson Navigation and Accessibility Features/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/lpHHNxa7josDCykhuJo28gKZx0yvgsgB" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Footprint/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/v_oOnftigRz03iXbmZ8AHnxEUETZTxom" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Exploring Your Online Presence/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/AkoACuIPkqFMmNL3zvHJ7f-wugT9ScO2" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Social Media/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/6yqbd2YstojswxGRFm4HM3kmEmhYFNaF" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Scenario 1: Applying for a PhD Programme/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/KMzDA0yNTVpW_DumpUsx2noS0HCLrl6L" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Protecting Yourself and Others/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/hGDW28xhajTwU-JxS19rtJtV8QKuLLy1" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Monitoring Your Online Identity Quiz/quiz</name>
+      <description lang="en-US">&lt;br&gt;Now you&amp;#39;ve made it to the end of this tutorial, it&amp;#39;s time to test your knowledge of online identity and reputation with our short quiz. We&amp;#39;ll be asking you questions about digital footprints and protecting yourself and others online, so if you want to revise any of the content now is the time to do so.&amp;nbsp;</description>
+    </activity>
+                                  
+<activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/hGDW28xhajTwU-JxS19rtJtV8QKuLLy1/cl139mkv40004266pfe7e9fls" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What is the term used to denote the traces of your presence left behind when you have been online? (Select one)</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl13ac1ph000i266pbwsges6v</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl139mkv50005266pv27ajesi</id>
+    <description lang="en-US">Digital path</description>
+  </component>
+    <component>
+    <id>choice_cl139mkv50006266p0yd9hh5v</id>
+    <description lang="en-US">Digital trace&lt;br&gt;</description>
+  </component>
+    <component>
+    <id>choice_cl13ac1ph000i266pbwsges6v</id>
+    <description lang="en-US">Digital footprint&lt;br&gt;</description>
+  </component>
+    <component>
+    <id>choice_cl13acbnz000j266pr1n3cm62</id>
+    <description lang="en-US">Digital handprint</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/hGDW28xhajTwU-JxS19rtJtV8QKuLLy1/cl139mkv50007266p3ypl0tgr" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What are the &lt;strong&gt;disadvantages&amp;nbsp;&lt;/strong&gt;of your online activity being recorded by websites and services? (Select all that apply)</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl139mkv60009266pi9r96q1u</correctResponsePattern>
+    <correctResponsePattern>choice_cl139mkv6000a266plhjpcp4a</correctResponsePattern>
+    <correctResponsePattern>choice_cl13aibwd00e5266pi35vgh2v</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl139mkv60008266pwqinuz6q</id>
+    <description lang="en-US">Not having to fill out address, credit card information, etc. across various sites</description>
+  </component>
+    <component>
+    <id>choice_cl139mkv6000a266plhjpcp4a</id>
+    <description lang="en-US">Leaving your information on other devices you have used temporarily</description>
+  </component>
+    <component>
+    <id>choice_cl139mkv6000b266paryq2mhr</id>
+    <description lang="en-US">Only seeing adverts that are relevant to your interests</description>
+  </component>
+    <component>
+    <id>choice_cl139mkv60009266pi9r96q1u</id>
+    <description lang="en-US">Others having access to information about you</description>
+  </component>
+    <component>
+    <id>choice_cl13aibwd00e5266pi35vgh2v</id>
+    <description lang="en-US">Possible security breaches if passwords or credit card information are hacked</description>
+  </component>
+    <component>
+    <id>choice_cl13aj25900gn266piurct832</id>
+    <description lang="en-US">Not having to type in logins/ passwords each time</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/hGDW28xhajTwU-JxS19rtJtV8QKuLLy1/cl13amw0m00pf266p8amolqv7" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What is at the top of the list of the BBC&amp;#39;s social media guidance for staff? (Select one)</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl13amw0m00pg266pw1mdok4a</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl13amw0m00pg266pw1mdok4a</id>
+    <description lang="en-US">Don&amp;#39;t do anything stupid</description>
+  </component>
+    <component>
+    <id>choice_cl13amw0m00ph266pmvfy1b08</id>
+    <description lang="en-US">Don&amp;#39;t share passwords</description>
+  </component>
+    <component>
+    <id>choice_cl13aoums00pi266ptroofpia</id>
+    <description lang="en-US">Don&amp;#39;t post up informal images of yourself</description>
+  </component>
+    <component>
+    <id>choice_cl13apix400pj266pblm7i5j3</id>
+    <description lang="en-US">Don&amp;#39;t reveal credit card information</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/hGDW28xhajTwU-JxS19rtJtV8QKuLLy1/cl13aq0pi00pk266pootn0za3" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or false? The default settings of most social media networks are enough to ensure my privacy and I don&amp;#39;t need to check the settings manually</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl13aq0pi00pm266ptv4u0js4</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl13aq0pi00pl266pdoaypuby</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_cl13aq0pi00pm266ptv4u0js4</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/hGDW28xhajTwU-JxS19rtJtV8QKuLLy1/cl13asbu200pn266pdh89tcg9" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or false? It is not possible for my employer or others to discover the messages I have been posting on services such as Twitter without my permission.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl13asbu300pp266pet4d1rte</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl13asbu200po266p8jphxq68</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_cl13asbu300pp266pet4d1rte</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/hGDW28xhajTwU-JxS19rtJtV8QKuLLy1/cmcuh7hav00x12a71yih9ig6n" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What are the signs that an image or video could be a deep fake? Select all that apply:</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cmcuh7hav00x32a71wwm0eqnh</correctResponsePattern>
+    <correctResponsePattern>choice_cmcuh7hav00x22a71lrqq6ldq</correctResponsePattern>
+    <correctResponsePattern>choice_cmcuh7hav00x52a71njs9m2hv</correctResponsePattern>
+    <correctResponsePattern>choice_cmcuh7hav00x42a71i0sshm5a</correctResponsePattern>
+    <correctResponsePattern>choice_cmcuh7hbh00x62a71858gekg9</correctResponsePattern>
+    <correctResponsePattern>choice_cmcuhbon000xd2a712vg51hqu</correctResponsePattern>
+    <correctResponsePattern>choice_cmcuhc23d00xg2a71zcfvdbjq</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cmcuh7hav00x22a71lrqq6ldq</id>
+    <description lang="en-US">Oddness around the mouth</description>
+  </component>
+    <component>
+    <id>choice_cmcuh7hav00x42a71i0sshm5a</id>
+    <description lang="en-US">Jerky video edits</description>
+  </component>
+    <component>
+    <id>choice_cmcuh7hav00x52a71njs9m2hv</id>
+    <description lang="en-US">Missing or additional fingers or toes</description>
+  </component>
+    <component>
+    <id>choice_cmcuh7hav00x32a71wwm0eqnh</id>
+    <description lang="en-US">Distorted letters or numbers</description>
+  </component>
+    <component>
+    <id>choice_cmcuh7hbh00x62a71858gekg9</id>
+    <description lang="en-US">Lack of continuity across a video vlip</description>
+  </component>
+    <component>
+    <id>choice_cmcuhbon000xd2a712vg51hqu</id>
+    <description lang="en-US">Inconsistencies between face and body</description>
+  </component>
+    <component>
+    <id>choice_cmcuhc23d00xg2a71zcfvdbjq</id>
+    <description lang="en-US">Odd elements of speech</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/995YTjopEgJ1MWLIB4IfaEkqalgyzKvZ" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://5eif_w3AlbeQ08X6A3oYfE1ZHwnYiQMi_rise/lfv0dNWMHN8rK05JQNSzQUaCS5FCWpHD" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
